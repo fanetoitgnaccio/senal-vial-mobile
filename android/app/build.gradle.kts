@@ -23,7 +23,7 @@ if (googleServicesFile.exists()) {
 
 android {
     namespace = "cl.ceduc.senalvial.senal_vial_mobile"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
