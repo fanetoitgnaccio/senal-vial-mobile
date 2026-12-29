@@ -1,0 +1,6 @@
+# Copia este archivo como android/key.properties (ignorado por Git)
+# NUNCA subas contraseñas reales ni archivos .jks/.keystore al repositorio.
+storePassword=CAMBIAR_PASSWORD_STORE
+keyPassword=CAMBIAR_PASSWORD_KEY
+keyAlias=upload
+storeFile=C:/ruta/segura/fuera/del/repo/senal-vial-upload.jks
