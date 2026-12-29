@@ -1,0 +1,26 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isValidImage() {
+      return request.resource.contentType.matches('image/(jpeg|jpg|png|webp)')
+        && request.resource.size <= 5 * 1024 * 1024;
+    }
+
+    match /inspecciones/{senaleticaId}/{fileName} {
+      allow read: if isSignedIn();
+      allow create: if isSignedIn()
+        && isValidImage()
+        && request.resource.metadata.tecnicoUid == request.auth.uid;
+      allow update, delete: if false;
+    }
+
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

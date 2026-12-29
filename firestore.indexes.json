@@ -1,0 +1,21 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "inspecciones",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "senaleticaId", "order": "ASCENDING" },
+        { "fieldPath": "fechaHora", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "senaleticas",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "activa", "order": "ASCENDING" },
+        { "fieldPath": "codigoQR", "order": "ASCENDING" }
+      ]
+    }
+  ],
+  "fieldOverrides": []
+}
