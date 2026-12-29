@@ -1,0 +1,20 @@
+Verificación de Firma Digital — Señal Vial v1.0.0
+Fecha: 2026-12-29
+Nota: No contiene contraseñas, keystores ni claves privadas.
+
+=== AAB (build/app/outputs/bundle/release/app-release.aab) ===
+Tamaño: 71.293.528 bytes (~68,0 MB)
+jarsigner -verify: jar verified.
+keytool -J-Duser.language=en -printcert -jarfile:
+  Owner: CN=jose cortes, OU=ceduc ucn, O=ceduc ucn, L=antofagasta, ST=antofagasta, C=1240000
+  Valid from: Tue Dec 29 20:39:15 GMT-03:00 2026 until: Sat May 16 19:39:15 GMT-04:00 2054
+  Signature algorithm: SHA384withRSA (2048-bit RSA key)
+  SHA1:   37:5E:16:A6:53:89:DE:81:E8:DB:DE:AF:8C:CA:72:26:61:50:7C:C2
+  SHA256: 2C:22:02:67:39:5C:61:4E:A3:A7:BA:8E:6A:97:DF:35:6A:86:FB:30:0A:B9:52:FC:77:38:8D:FE:3B:EF:AF:AF
+
+=== APK (build/app/outputs/flutter-apk/app-release.apk) ===
+Tamaño: 81.686.104 bytes (~77,9 MB)
+apksigner verify --print-certs:
+  Signer #1 certificate DN: CN=jose cortes, OU=ceduc ucn, O=ceduc ucn, L=antofagasta, ST=antofagasta, C=1240000
+  Signer #1 certificate SHA-256 digest: 2c220267395c614ea3a7ba8e6a97df356a86fb300ab952fc77388dfe3befafaf
+  Signer #1 certificate SHA-1 digest: 375e16a65389de81e8dbdeaf8cca722661507cc2
