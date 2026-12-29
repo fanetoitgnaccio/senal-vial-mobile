@@ -6,7 +6,8 @@
 - **Tag Git recomendado:** `v1.0.0`
 - **Fecha:** 29-12-2026
 - **Autor:** José Cortés (`josecortes17ke@gmail.com`)
-- **GitHub Release:** `<URL_REPOSITORIO>/releases/tag/v1.0.0` *(completar al publicar el repositorio en GitHub)*
+- **Repositorio GitHub:** https://github.com/fanetoitgnaccio/senal-vial-mobile
+- **GitHub Release:** https://github.com/fanetoitgnaccio/senal-vial-mobile/releases/tag/v1.0.0
 
 ## 2. Notas de Versión (`v1.0.0`)
 - Autenticación de técnicos con Firebase Auth y protección de rutas privadas (`RF-28`).

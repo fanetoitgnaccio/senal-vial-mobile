@@ -6,7 +6,8 @@ Aplicación móvil Android desarrollada para el examen práctico del módulo **C
 - **Docente:** Iván Estrada Ríos
 - **Fecha:** 29-12-2026
 - **Versión:** `1.0.0+1`
-- **GitHub Release:** `<AGREGAR_ENLACE_RELEASE_v1.0.0_AL_PUBLICAR>`
+- **Repositorio GitHub:** https://github.com/fanetoitgnaccio/senal-vial-mobile
+- **GitHub Release:** https://github.com/fanetoitgnaccio/senal-vial-mobile/releases/tag/v1.0.0
 
 ---
 

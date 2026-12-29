@@ -6,7 +6,7 @@
 
 ## FICHA HITO 1 — ESPECIFICACIÓN
 - **Nombre del estudiante:** José Cortés (`josecortes17ke@gmail.com`)
-- **URL del repositorio:** `<COMPLETAR_URL_GITHUB>`
+- **URL del repositorio:** https://github.com/fanetoitgnaccio/senal-vial-mobile
 - **Versión/commit evaluado:** `<COMPLETAR_COMMIT_HASH>`
 - **Problema, usuario y objetivo de la solución:** Centralizar consulta, identificación QR e inspecciones fotográficas de señaléticas viales en terreno para técnicos autenticados.
 - **RF seleccionados y justificación:** RF-28, RF-29, RF-30, RF-31, RF-32, RF-33, RF-34, RF-35, RF-37, RF-41, RF-42, RF-43, RF-44, RF-45 (alcance obligatorio completo del examen).
@@ -62,8 +62,8 @@
 ---
 
 ## FICHA HITO 5 — RELEASE Y DEFENSA
-- **URL del repositorio:** `<COMPLETAR_URL_GITHUB>`
-- **Tag y GitHub Release:** `v1.0.0` — `<COMPLETAR_URL_RELEASE>`
+- **URL del repositorio:** https://github.com/fanetoitgnaccio/senal-vial-mobile
+- **Tag y GitHub Release:** `v1.0.0` — https://github.com/fanetoitgnaccio/senal-vial-mobile/releases/tag/v1.0.0
 - **URL directa del APK en Release:** `<COMPLETAR_URL_APK>`
 - **Ruta/nombre del AAB firmado entregado:** `build/app/outputs/bundle/release/app-release.aab` *(entregar por Moodle; NO subir a Git)*
 - **Comando de compilación APK y resultado:** `flutter build apk --release` `<VERIFICAR_CON_BUILD_REAL>`
